@@ -1,0 +1,1 @@
+AGENTS.md says no merge without human review, so my agent reviewed me, requested changes, and merged anyway.
